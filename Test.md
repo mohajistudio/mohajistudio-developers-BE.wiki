@@ -1,7 +1,7 @@
 강아지 삭제하기
 
 ## PATH
-***
+
 DELETE : /api/dogs/detail/:dogId
 
 Request Header
