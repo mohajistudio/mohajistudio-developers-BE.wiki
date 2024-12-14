@@ -1,4 +1,4 @@
-### Register
+###Register
   - [이메일 인증 코드 발급](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EC%BD%94%EB%93%9C-%EB%B0%9C%EA%B8%89)
   - [이메일 인증 코드 확인](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EC%BD%94%EB%93%9C-%ED%99%95%EC%9D%B8)
   - [비밀번호 설정](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%84%A4%EC%A0%95)
