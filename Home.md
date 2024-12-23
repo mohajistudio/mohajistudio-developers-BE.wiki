@@ -17,3 +17,4 @@
 ### Policy
 
   - [게시글 작성 정책](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%91%EC%84%B1-%EC%A0%95%EC%B1%85)
+  - [게시글 조회수 정책](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C%EC%88%98-%EC%A0%95%EC%B1%85)
