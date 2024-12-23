@@ -10,3 +10,10 @@
   - [비밀번호 설정](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%84%A4%EC%A0%95)
   - [닉네임 설정](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EB%8B%89%EB%84%A4%EC%9E%84-%EC%84%A4%EC%A0%95)
   - [회원가입 상태 조회](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EC%83%81%ED%83%9C-%EC%A1%B0%ED%9A%8C)
+
+
+***
+
+### Policy
+
+  - [게시글 작성 정책](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%91%EC%84%B1-%EC%A0%95%EC%B1%85)
