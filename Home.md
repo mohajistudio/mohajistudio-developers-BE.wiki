@@ -11,6 +11,10 @@
   - [닉네임 설정](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EB%8B%89%EB%84%A4%EC%9E%84-%EC%84%A4%EC%A0%95)
   - [회원가입 상태 조회](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EC%83%81%ED%83%9C-%EC%A1%B0%ED%9A%8C)
 
+### Posts
+
+  - [게시글 작성](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%91%EC%84%B1)
+  - [게시글 미디어 파일 업로드](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%AF%B8%EB%94%94%EC%96%B4-%ED%8C%8C%EC%9D%BC-%EC%97%85%EB%A1%9C%EB%93%9C)
 
 ***
 
