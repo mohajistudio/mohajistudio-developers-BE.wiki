@@ -21,6 +21,10 @@
 
   - [사용자 조회](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A1%B0%ED%9A%8C)
 
+### Tags
+
+  - [태그 조회](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%ED%83%9C%EA%B7%B8-%EC%A1%B0%ED%9A%8C)
+
 ***
 
 ### Policy
