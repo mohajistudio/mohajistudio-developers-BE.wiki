@@ -20,6 +20,7 @@
 ### Users
 
   - [사용자 조회](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A1%B0%ED%9A%8C)
+  - [사용자 상세 조회](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
 
 ### Tags
 
