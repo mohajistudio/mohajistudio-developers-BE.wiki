@@ -23,6 +23,7 @@
   - [사용자 조회](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A1%B0%ED%9A%8C)
   - [사용자 상세 조회](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
   - [사용자 수정](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%88%98%EC%A0%95)
+  - [로그아웃](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83)
 
 ### Tags
 
