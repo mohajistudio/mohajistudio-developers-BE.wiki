@@ -1,6 +1,7 @@
 
 ### Authentication
   - [로그인](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+  - [로그아웃](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83)
   - [토큰 재발급](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89)
 
 ### Register
