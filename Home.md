@@ -16,7 +16,6 @@
 
   - [게시글 조회](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C)
   - [게시글 작성](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%91%EC%84%B1)
-  - [게시글 미디어 파일 업로드](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%AF%B8%EB%94%94%EC%96%B4-%ED%8C%8C%EC%9D%BC-%EC%97%85%EB%A1%9C%EB%93%9C)
 
 ### Users
 
@@ -27,6 +26,9 @@
 ### Tags
 
   - [태그 조회](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%ED%83%9C%EA%B7%B8-%EC%A1%B0%ED%9A%8C)
+
+### MediaFiles
+  - [미디어 파일 업로드](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EB%AF%B8%EB%94%94%EC%96%B4-%ED%8C%8C%EC%9D%BC-%EC%97%85%EB%A1%9C%EB%93%9C)
 
 ***
 
