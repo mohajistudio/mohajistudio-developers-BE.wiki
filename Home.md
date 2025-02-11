@@ -16,6 +16,7 @@
 
   - [게시글 조회](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C)
   - [게시글 작성](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%9E%91%EC%84%B1)
+  - [게시글 개요 생성](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EA%B2%8C%EC%8B%9C%EA%B8%80-%EA%B0%9C%EC%9A%94-%EC%83%9D%EC%84%B1)
 
 ### Users
 
