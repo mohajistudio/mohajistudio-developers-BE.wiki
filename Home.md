@@ -3,7 +3,7 @@
   - [로그인](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
   - [로그아웃](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83)
   - [토큰 재발급](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%ED%86%A0%ED%81%B0-%EC%9E%AC%EB%B0%9C%EA%B8%89)
-  - [비밀번호 재설정 - 인증 메일 요청]()
+  - [비밀번호 재설정 - 인증 메일 요청](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%9E%AC%EC%84%A4%EC%A0%95-%E2%80%90-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EC%9A%94%EC%B2%AD)
   - [비밀번호 재설정 - 인증 메일 확인]()
   - [비밀번호 재설정]()
 
