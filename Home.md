@@ -40,6 +40,8 @@
 ### ContactTypes
   - [연락처 유형 조회](https://github.com/mohajistudio/mohajistudio-developers-BE/wiki/%EC%97%B0%EB%9D%BD%EC%B2%98-%EC%9C%A0%ED%98%95-%EC%A1%B0%ED%9A%8C)
 
+<br>
+
 ***
 
 ### Policy
